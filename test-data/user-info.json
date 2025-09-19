@@ -1,0 +1,26 @@
+{
+    "good_data": {
+        "first_name": "Generic",
+        "last_name": "User",
+        "email": "genericuser33@mailmail.com",
+        "phone": "0123 4567889"
+    },
+    "bad_data_1": {
+        "first_name": "",
+        "last_name": "",
+        "email": "ge",
+        "phone": "0123 45",
+        "error": "Firstname should not be blank",
+        "error2": "Lastname should not be blank",
+        "error3": "must be a well-formed email address",
+        "error4": "size must be between 11 and 21"
+    },
+    "bad_data_2": {
+        "first_name": "as",
+        "last_name": "ds",
+        "email": "genericuser33@mailmail.com",
+        "phone": "0123 4567889",
+        "error": "size must be between 3 and 18",
+        "error2": "size must be between 3 and 30"
+    }
+}
